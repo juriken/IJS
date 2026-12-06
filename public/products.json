@@ -15,7 +15,7 @@
   "EPXE-5288": {
     "id": "EPXE-5288",
     "title": "Blu-ray Morning Musume.'25 Concert Tour Autumn - Movin' Forward with Hope - Haga Akane Yokoyama Reina Sotsugyo Special",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥10,000",
     "price_num": 10000,
@@ -28,7 +28,7 @@
   "EPXE-5010": {
     "id": "EPXE-5010",
     "title": "Blu-ray Morning Musume. Concert Tour 2011 Haru Shin Soseiki Fantasy DX - 9 Kimen wo Mukaete - [Blu-ray]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥5,714",
     "price_num": 5714,
@@ -249,7 +249,7 @@
   "EPXE-5276": {
     "id": "EPXE-5276",
     "title": "Blu-ray Morning Musume.'25 Concert Tour Haru Mighty Magic DX - Ikuta Erina wo Miokutte -",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥11,000",
     "price_num": 11000,
@@ -418,7 +418,7 @@
   "NEOBK-43796": {
     "id": "NEOBK-43796",
     "title": "BOOK Morning Musume. Concert Tour '07 Haru (TOKYO NEWS MOOK Tsukan 78 Go)",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥2,286",
     "price_num": 2286,
@@ -522,7 +522,7 @@
   "NEODAI-199081": {
     "id": "NEODAI-199081",
     "title": "Collectible Morning Musume. '24 Concert Tour Spring MOTTO MORNING MUSUME. Solo Scarf Towel [Sakurai Rio]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥2,800",
     "price_num": 2800,
@@ -535,7 +535,7 @@
   "NEODAI-185593": {
     "id": "NEODAI-185593",
     "title": "Collectible Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show\" MORNING MUSUME. '23 Penlight",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥4,000",
     "price_num": 4000,
@@ -717,7 +717,7 @@
   "DCFGDS-804310-A": {
     "id": "DCFGDS-804310-A",
     "title": "Collectible Tour T-shirt (Size: XL) [Morning Musume. Tanjyo 20 Shunen Kinen Concert Tour 2017 Aki - We are MORNING MUSUME. -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥2,727",
     "price_num": 2727,
@@ -1224,7 +1224,7 @@
   "HKBN-50262": {
     "id": "HKBN-50262",
     "title": "DVD ANGERME CONCERT 2023 BIG LOVE Akari Takeuchi FINAL LIVE \"ANGERME yori Ai wo Komete\"",
-    "artist": "ANGERME",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥4,500",
     "price_num": 4500,
@@ -1237,7 +1237,7 @@
   "HKXN-50119": {
     "id": "HKXN-50119",
     "title": "Blu-ray ANGERME CONCERT 2023 BIG LOVE Akari Takeuchi FINAL LIVE \"ANGERME yori Ai wo Komete\"",
-    "artist": "ANGERME",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥9,000",
     "price_num": 9000,
@@ -1757,7 +1757,7 @@
   "NEODAI-170982": {
     "id": "NEODAI-170982",
     "title": "Collectible Juice=Juice 10th ANNIVERSARY CONCERT TOUR -10th Juice- Encore Solo Scarf Towel [Matsunaga Riai]",
-    "artist": "Juice=Juice",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥2,800",
     "price_num": 2800,
@@ -1770,7 +1770,7 @@
   "NEODAI-171066": {
     "id": "NEODAI-171066",
     "title": "Collectible Juice=Juice 10th ANNIVERSARY CONCERT TOUR -10th Juice- Encore Solo Scarf Towel [Kudo Yume]",
-    "artist": "Juice=Juice",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥2,800",
     "price_num": 2800,
@@ -2433,7 +2433,7 @@
   "NEODAI-254119": {
     "id": "NEODAI-254119",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] [Limited Time Make-to-Order] Tsubaki Factory 10th Anniversary Live Tour 2025 Spring -OUR DAYS GO ON- May 10 Solo A5 Wide Size Photo [Kasai Yumi]",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -2446,7 +2446,7 @@
   "NEODAI-254120": {
     "id": "NEODAI-254120",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] [Limited Time Make-to-Order] Tsubaki Factory 10th Anniversary Live Tour 2025 Spring -OUR DAYS GO ON- May 10 Solo A5 Wide Size Photo [Fukuda Marin]",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -2459,7 +2459,7 @@
   "NEODAI-254121": {
     "id": "NEODAI-254121",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] [Limited Time Make-to-Order] Tsubaki Factory 10th Anniversary Live Tour 2025 Spring -OUR DAYS GO ON- May 10 Solo A5 Wide Size Photo [Murata Yu]",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -2472,7 +2472,7 @@
   "NEODAI-254122": {
     "id": "NEODAI-254122",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] [Limited Time Make-to-Order] Tsubaki Factory 10th Anniversary Live Tour 2025 Spring -OUR DAYS GO ON- May 10 Solo A5 Wide Size Photo [Doi Fuka]",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -2693,7 +2693,7 @@
   "NEODAI-233079": {
     "id": "NEODAI-233079",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] [Limited Time Make-to-Order] Tsubaki Factory Live Tour 2024 Autumn -Kodo- November 26 Solo A5 Wide Size Photo [Yofu Runo]",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -2706,7 +2706,7 @@
   "NEODAI-233078": {
     "id": "NEODAI-233078",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] [Limited Time Make-to-Order] Tsubaki Factory Live Tour 2024 Autumn -Kodo- November 23 Solo A5 Wide Size Photo [Yofu Runo]",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -2745,7 +2745,7 @@
   "NEODAI-230517": {
     "id": "NEODAI-230517",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] [Limited Time Make-to-Order] Tsubaki Factory Live Tour 2024 Autumn -Kodo- November 2nd Solo A5 Wide Size Photo [Onoda Saori]",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -2758,7 +2758,7 @@
   "NEODAI-230530": {
     "id": "NEODAI-230530",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] [Limited Time Make-to-Order] Tsubaki Factory Live Tour 2024 Autumn -Kodo- November 4th Solo A5 Wide Size Photo [Onoda Saori]",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -2771,7 +2771,7 @@
   "NEODAI-229134": {
     "id": "NEODAI-229134",
     "title": "Collectible Ninuma Kisora \"Tsubaki Factory Concert Tour 2024 Spring \"C'mon Everybody !\" Ninuma Kisora Graduation Sppecial - Ready Go!Now!-\" Live Version Part 1 2 Set (Photo Set)",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥320",
     "price_num": 320,
@@ -2810,7 +2810,7 @@
   "NEODAI-229165": {
     "id": "NEODAI-229165",
     "title": "Collectible Doi Fuka \"Tsubaki Factory Concert Tour 2024 Spring \"C'mon Everybody !\" Ninuma Kisora Graduation Sppecial - Ready Go!Now!-\" Live Version Part 1 2 3 Set (Photo Set)",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥480",
     "price_num": 480,
@@ -2823,7 +2823,7 @@
   "NEODAI-229183": {
     "id": "NEODAI-229183",
     "title": "Collectible Yofuu Runo \"Tsubaki Factory Concert Tour 2024 Spring \"C'mon Everybody !\" Ninuma Kisora Graduation Sppecial - Ready Go!Now!-\" Live Version Part 1 2 3 Set (Photo Set)",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥480",
     "price_num": 480,
@@ -3811,7 +3811,7 @@
   "NEODAI-187157": {
     "id": "NEODAI-187157",
     "title": "DVD NMB48 12th Anniversary LIVE COLLECTION 2022 [UNIVERSAL MUSIC STORE Limited Edition] w/ UNIVERSAL MUSIC STORE Bonus: Postcard",
-    "artist": "W",
+    "artist": "NMB48",
     "category": "Hello! Project",
     "price": "¥27,000",
     "price_num": 27000,
@@ -19082,7 +19082,7 @@
   "NEODAI-183858": {
     "id": "NEODAI-183858",
     "title": "Blu-ray NMB48 12th Anniversary LIVE COLLECTION 2022 [UNIVERSAL MUSIC STORE Limited Edition] w/ UNIVERSAL MUSIC STORE Bonus: Postcard",
-    "artist": "W",
+    "artist": "NMB48",
     "category": "Hello! Project",
     "price": "¥33,000",
     "price_num": 33000,
@@ -22334,7 +22334,7 @@
   "EPXE-5257": {
     "id": "EPXE-5257",
     "title": "Blu-ray Tsubaki Factory Concert Tour 2024 Haru C'mon Everybody! -Niinuma Kisora Sotsugyo Special- Ready Go! Now!",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥6,500",
     "price_num": 6500,
@@ -29503,7 +29503,7 @@
   "NEODAI-146128": {
     "id": "NEODAI-146128",
     "title": "DVD Used [Secondhand] We are Buono! Buono! Live Tour 2010",
-    "artist": "W",
+    "artist": "Buono!",
     "category": "Hello! Project",
     "price": "¥990",
     "price_num": 990,
@@ -33189,7 +33189,7 @@
   "HKXN-50077": {
     "id": "HKXN-50077",
     "title": "Blu-ray Juice=Juice & Country Girls Live - Yanagawa Nanami Sotsugyo Special -",
-    "artist": "Juice=Juice",
+    "artist": "Country Girls",
     "category": "Hello! Project",
     "price": "¥5,278",
     "price_num": 5278,
@@ -33202,7 +33202,7 @@
   "HKBN-50237": {
     "id": "HKBN-50237",
     "title": "DVD Juice=Juice & Country Girls Live - Yanagawa Nanami Sotsugyo Special -",
-    "artist": "Juice=Juice",
+    "artist": "Country Girls",
     "category": "Hello! Project",
     "price": "¥4,000",
     "price_num": 4000,
@@ -33384,7 +33384,7 @@
   "DCFGDS-803256-A": {
     "id": "DCFGDS-803256-A",
     "title": "Collectible A5 Wide Photo Set (2 Pieces) [Country Girls Concert Tour 2017 Haru - Momochi-ism -]",
-    "artist": "W",
+    "artist": "Country Girls",
     "category": "Hello! Project",
     "price": "¥909",
     "price_num": 909,
@@ -33436,7 +33436,7 @@
   "DCFGDS-903263": {
     "id": "DCFGDS-903263",
     "title": "Collectible A5 Wide Photo Set of 2 Pieces Part-2[Country Girls Live Tour2016 Fuyu]",
-    "artist": "W",
+    "artist": "Country Girls",
     "category": "Hello! Project",
     "price": "¥909",
     "price_num": 909,
@@ -33462,7 +33462,7 @@
   "DCFGDS-903205": {
     "id": "DCFGDS-903205",
     "title": "Collectible Live Wristband[Country Girls Live Tour2016 Fuyu]",
-    "artist": "W",
+    "artist": "Country Girls",
     "category": "Hello! Project",
     "price": "¥727",
     "price_num": 727,
@@ -33800,7 +33800,7 @@
   "DCFGDS-942119": {
     "id": "DCFGDS-942119",
     "title": "Collectible Chisaki Morito Wrist Band [Country Girls Live Tour 2015]",
-    "artist": "W",
+    "artist": "Country Girls",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -33826,7 +33826,7 @@
   "DCFGDS-942118": {
     "id": "DCFGDS-942118",
     "title": "Collectible Manaka Inaba Wrist Band [Country Girls Live Tour 2015]",
-    "artist": "W",
+    "artist": "Country Girls",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -33839,7 +33839,7 @@
   "DCFGDS-942115": {
     "id": "DCFGDS-942115",
     "title": "Collectible Tour Wrist Band [Country Girls Live Tour 2015]",
-    "artist": "W",
+    "artist": "Country Girls",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -33865,7 +33865,7 @@
   "DCFGDS-942116": {
     "id": "DCFGDS-942116",
     "title": "Collectible Momoko Tsugunaga Wrist Band [Country Girls Live Tour 2015]",
-    "artist": "W",
+    "artist": "Country Girls",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -34073,7 +34073,7 @@
   "NEODAI-193522": {
     "id": "NEODAI-193522",
     "title": "DVD NMB48 5th & 6th Anniversary LIVE",
-    "artist": "W",
+    "artist": "NMB48",
     "category": "Hello! Project",
     "price": "¥24,200",
     "price_num": 24200,
@@ -36233,7 +36233,7 @@
   "NEODAI-158070": {
     "id": "NEODAI-158070",
     "title": "DVD Used [Secondhand] Suzuki Airi on Buono! LIVE TOUR 2011 WINTER -Re;Buono!-",
-    "artist": "W",
+    "artist": "Buono!",
     "category": "Hello! Project",
     "price": "¥9,800",
     "price_num": 9800,
@@ -36805,7 +36805,7 @@
   "EPBE-5194": {
     "id": "EPBE-5194",
     "title": "DVD Melon Kinenbi Concert Tour 2005 Winter \"Kyo mo Meron Ashita mo Meron, Christmas Ha Maskmeron De!\"",
-    "artist": "W",
+    "artist": "Melon Kinenbi",
     "category": "Hello! Project",
     "price": "¥3,800",
     "price_num": 3800,
@@ -46127,7 +46127,7 @@
   "NEODAI-179527": {
     "id": "NEODAI-179527",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] [Limited Time Make-to-Order] Tsubaki Factory Concert Tour 2023 Autumn \"Atarayo\" 10/7 Dated Solo A5 Wide Size Photo [Yofu Runo]",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -48415,7 +48415,7 @@
   "NEODAI-183500": {
     "id": "NEODAI-183500",
     "title": "APPAREL Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show -Seiiki-\" Fukumura Mizuki Graduation Special Fukumura Mizuki Graduation Commemoration T-Shirt Black (Size: M)",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,800",
     "price_num": 3800,
@@ -55739,7 +55739,7 @@
   "NEODAI-185595": {
     "id": "NEODAI-185595",
     "title": "APPAREL Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show -Seiiki-\" Fukumura Mizuki Graduation Special Fukumura Mizuki Graduation Commemoration T-Shirt [White] (Size: L)",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,800",
     "price_num": 3800,
@@ -64073,7 +64073,7 @@
   "DCFGDS-825343-A": {
     "id": "DCFGDS-825343-A",
     "title": "Collectible [ANGERME Concert Tour 2019 Haru - Rinne Tensei -] Wada Ayaka 2L-sized Photo with Message (12 Pieces) (2 Shot x 11 + Group x 1)",
-    "artist": "ANGERME",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥2,727",
     "price_num": 2727,
@@ -64086,7 +64086,7 @@
   "HKXN-50080": {
     "id": "HKXN-50080",
     "title": "Blu-ray Hello Pro Premium ANGERME Concert Tour 2019 Haru Final Wada Ayaka Sotsugyo Special Rinne Tensei - Arutoki Umareta Ai no Teisho -",
-    "artist": "ANGERME",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥9,000",
     "price_num": 9000,
@@ -64164,7 +64164,7 @@
   "HKBN-50239": {
     "id": "HKBN-50239",
     "title": "DVD Hello Pro Premium ANGERME Concert Tour 2019 Haru Final Wada Ayaka Sotsugyo Special Rinne Tensei - Arutoki Umareta Ai no Teisho -",
-    "artist": "ANGERME",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥4,500",
     "price_num": 4500,
@@ -64281,7 +64281,7 @@
   "DCFGDS-817316-A": {
     "id": "DCFGDS-817316-A",
     "title": "Collectible [ANGERMELive Tour 2018 Aki Denko Sekka] Work Cap",
-    "artist": "ANGERME",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥3,182",
     "price_num": 3182,
@@ -64307,7 +64307,7 @@
   "NEODAI-46153": {
     "id": "NEODAI-46153",
     "title": "DVD ANGERME 1st Overseas Live Tour in Paris w/ e-LineUP!Mall Photo",
-    "artist": "ANGERME",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥5,500",
     "price_num": 5500,
@@ -64619,7 +64619,7 @@
   "DCFGDS-804190-A": {
     "id": "DCFGDS-804190-A",
     "title": "Collectible Off Shot L Photo Set (8 Pieces) [e-LineUP!Mall Limited] [ANGERME Concert Tour 2017 Haru - Kawarumono Kawaranaimono -]",
-    "artist": "ANGERME",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥1,111",
     "price_num": 1111,
@@ -64684,7 +64684,7 @@
   "HKXN-50058": {
     "id": "HKXN-50058",
     "title": "Blu-ray ANGERME Concert Tour 2017 Haru - Kawaru Mono Kawaranai Mono -",
-    "artist": "ANGERME",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥5,278",
     "price_num": 5278,
@@ -64697,7 +64697,7 @@
   "HKBN-50215": {
     "id": "HKBN-50215",
     "title": "DVD ANGERME Concert Tour 2017 Haru - Kawaru Mono Kawaranai Mono -",
-    "artist": "ANGERME",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥4,000",
     "price_num": 4000,
@@ -65087,7 +65087,7 @@
   "DCFGDS-945364": {
     "id": "DCFGDS-945364",
     "title": "Collectible Kanon Fukuda Solo Wrist Band [ANGERME First Concert Tour 2015 Aki \"Hyakka Ryoran\"]",
-    "artist": "ANGERME",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -67386,7 +67386,7 @@
   "EPBE-5632": {
     "id": "EPBE-5632",
     "title": "DVD Morning Musume.'25 Concert Tour Haru Mighty Magic DX - Ikuta Erina wo Miokutte -",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥6,000",
     "price_num": 6000,
@@ -67687,7 +67687,7 @@
   "EPBE-5630": {
     "id": "EPBE-5630",
     "title": "DVD Morning Musume. '24 Concert Tour Aki WE CAN DANCE! -Bla Eld- Ishida Ayumi Final",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥6,000",
     "price_num": 6000,
@@ -67752,7 +67752,7 @@
   "EPBE-5642": {
     "id": "EPBE-5642",
     "title": "DVD Morning Musume.'25 Concert Tour Autumn - Movin' Forward with Hope - Haga Akane Yokoyama Reina Sotsugyo Special",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥10,000",
     "price_num": 10000,
@@ -67882,7 +67882,7 @@
   "NEODAI-260342": {
     "id": "NEODAI-260342",
     "title": "Collectible Morning Musume. '25 Concert Tour Spring Mighty Magic DX-Ikuta Erina wo Miokutte- Solo Acrylic Stand Keychain [Makino Maria]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,800",
     "price_num": 1800,
@@ -67947,7 +67947,7 @@
   "EPXE-5266": {
     "id": "EPXE-5266",
     "title": "Blu-ray Morning Musume. '24 Concert Tour Aki WE CAN DANCE! -Bla Eld- Ishida Ayumi Final",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥10,000",
     "price_num": 10000,
@@ -68025,7 +68025,7 @@
   "NEODAI-233471": {
     "id": "NEODAI-233471",
     "title": "DVD Morning Musume. '24 Concert Tour Autumn WE CAN DANCE ! MORNING MUSUME.'24 DVD MAGAZINE Vol.153",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,000",
     "price_num": 3000,
@@ -68116,7 +68116,7 @@
   "NEODAI-234655": {
     "id": "NEODAI-234655",
     "title": "DVD Morning Musume. '24 Concert Tour Autumn WE CAN DANCE !-Bla Eld -Ishida Ayumi FINAL MORNING MUSUME.'24 DVD MAGAZINE Vol.154 -Ishida Ayumi Graduation Memorial -",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥5,000",
     "price_num": 5000,
@@ -68233,7 +68233,7 @@
   "NEODAI-224080": {
     "id": "NEODAI-224080",
     "title": "DVD Morning Musume. '24 Concert Tour Autumn WE CAN DANCE ! MORNING MUSUME.'24 DVD MAGAZINE Vol.151",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,000",
     "price_num": 3000,
@@ -68246,7 +68246,7 @@
   "NEODAI-224084": {
     "id": "NEODAI-224084",
     "title": "DVD Morning Musume. '24 Concert Tour Autumn WE CAN DANCE ! MORNING MUSUME.'24 DVD MAGAZINE Vol.152",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,000",
     "price_num": 3000,
@@ -68259,7 +68259,7 @@
   "NEODAI-224085": {
     "id": "NEODAI-224085",
     "title": "Collectible Morning Musume. '24 Concert Tour Autumn WE CAN DANCE ! Solo Acrylic Stand Keychain [Nonaka Miki]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,800",
     "price_num": 1800,
@@ -68298,7 +68298,7 @@
   "NEODAI-224088": {
     "id": "NEODAI-224088",
     "title": "Collectible Morning Musume. '24 Concert Tour Autumn WE CAN DANCE ! Solo 2L-Sized Photo Set of 2 A [Nonaka Miki]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -68324,7 +68324,7 @@
   "NEODAI-224090": {
     "id": "NEODAI-224090",
     "title": "Collectible Morning Musume. '24 Concert Tour Autumn WE CAN DANCE ! Solo 2L-Sized Photo Set of 2 B [Nonaka Miki]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -68532,7 +68532,7 @@
   "NEODAI-206377": {
     "id": "NEODAI-206377",
     "title": "Collectible [Deadline: May 17 / 9:00 (Japan Time)] [Shipping Estimate: Usually in 3-4 Weeks] Morning Musume. '24 Concert Tour Spring MOTTO MORNING MUSUME. May 4 Solo A5 Wide Size Photo [Ikuta Erina]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -68597,7 +68597,7 @@
   "NEODAI-199319": {
     "id": "NEODAI-199319",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] Morning Musume. '24 Concert Tour Spring MOTTO MORNING MUSUME. 3/17 Solo A5 Wide Size Photo [Ikuta Erina]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -68610,7 +68610,7 @@
   "NEODAI-199322": {
     "id": "NEODAI-199322",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] [Limited Time Make-to-Order] Morning Musume. '24 Concert Tour Spring MOTTO MORNING MUSUME. 3/16 Solo A5 Wide Size Photo [Ikuta Erina]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -68623,7 +68623,7 @@
   "NEODAI-199323": {
     "id": "NEODAI-199323",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] [Limited Time Make-to-Order] Morning Musume. '24 Concert Tour Spring MOTTO MORNING MUSUME. 3/16 Solo A5 Wide Size Photo [Nonaka MIki]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -68649,7 +68649,7 @@
   "NEODAI-199327": {
     "id": "NEODAI-199327",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] Morning Musume. '24 Concert Tour Spring MOTTO MORNING MUSUME. 3/17 Solo A5 Wide Size Photo [Nonaka MIki]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -68662,7 +68662,7 @@
   "NEODAI-199328": {
     "id": "NEODAI-199328",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] Morning Musume. '24 Concert Tour Spring MOTTO MORNING MUSUME. 3/24 Solo A5 Wide Size Photo [Ikuta Erina]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -68779,7 +68779,7 @@
   "EPXE-5251": {
     "id": "EPXE-5251",
     "title": "Blu-ray Morning Musume.'23 Concert Tour Aki \"Neverending Shine Show -Seiiki-\" Fukumura Mizuki Sotsugyo Special",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥6,500",
     "price_num": 6500,
@@ -68792,7 +68792,7 @@
   "EPXE-5250": {
     "id": "EPXE-5250",
     "title": "Blu-ray Morning Musume.'23 Concert Tour Aki \"Neverending Shine Show\" Special",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥6,500",
     "price_num": 6500,
@@ -68805,7 +68805,7 @@
   "EPBE-5628": {
     "id": "EPBE-5628",
     "title": "DVD Morning Musume.'23 Concert Tour Aki \"Neverending Shine Show -Seiiki-\" Fukumura Mizuki Sotsugyo Special",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥4,500",
     "price_num": 4500,
@@ -68818,7 +68818,7 @@
   "EPBE-5627": {
     "id": "EPBE-5627",
     "title": "DVD Morning Musume.'23 Concert Tour Aki \"Neverending Shine Show\" Special",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥4,500",
     "price_num": 4500,
@@ -68922,7 +68922,7 @@
   "NEODAI-185538": {
     "id": "NEODAI-185538",
     "title": "Collectible Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show -Seiiki-\" Fukumura Mizuki Graduation Special Fukumura Mizuki Graduation Commemoration 2L-Sized Photo Set of 4 B [Fukumura Mizuki]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,200",
     "price_num": 1200,
@@ -68935,7 +68935,7 @@
   "NEODAI-185539": {
     "id": "NEODAI-185539",
     "title": "Collectible Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show -Seiiki-\" Fukumura Mizuki Graduation Special A4 Size Photo",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,600",
     "price_num": 1600,
@@ -68974,7 +68974,7 @@
   "NEODAI-185547": {
     "id": "NEODAI-185547",
     "title": "Collectible Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show -Seiiki-\" Fukumura Mizuki Graduation Special Fukumura Mizuki Graduation Commemoration 2L-Sized Photo Set of 4 A [Fukumura Mizuki]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,200",
     "price_num": 1200,
@@ -68987,7 +68987,7 @@
   "NEODAI-185549": {
     "id": "NEODAI-185549",
     "title": "Collectible Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show -Seiiki-\" Fukumura Mizuki Graduation Special Fukumura Mizuki Graduation Commemoration Photo Set of 14",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥2,520",
     "price_num": 2520,
@@ -69026,7 +69026,7 @@
   "NEODAI-185553": {
     "id": "NEODAI-185553",
     "title": "DVD Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show -Seiiki-\" Fukumura Mizuki Graduation Special MORNING MUSUME. '23 DVD MAGAZINE Vol.146 - Fukumura Mizuki Graduation Memorial -",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥5,000",
     "price_num": 5000,
@@ -69091,7 +69091,7 @@
   "NEODAI-185596": {
     "id": "NEODAI-185596",
     "title": "APPAREL Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show -Seiiki-\" Fukumura Mizuki Graduation Special Fukumura Mizuki Graduation Commemoration Silicone Band NEODAI-185596",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥700",
     "price_num": 700,
@@ -69117,7 +69117,7 @@
   "NEODAI-183493": {
     "id": "NEODAI-183493",
     "title": "APPAREL Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show\" Tote Bag (w/ Clear Pocket) [Ayumi Ishida] NEODAI-183493",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥2,500",
     "price_num": 2500,
@@ -69130,7 +69130,7 @@
   "NEODAI-183542": {
     "id": "NEODAI-183542",
     "title": "Collectible Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show\" Illuminating Retro Name Signboard Keychain [Ayumi Ishida] w/ Photo",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,500",
     "price_num": 1500,
@@ -69221,7 +69221,7 @@
   "NEODAI-177924": {
     "id": "NEODAI-177924",
     "title": "Collectible Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show\" Solo 2L-Sized Photo Set of 2 B [Ikuta Erina]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -69234,7 +69234,7 @@
   "NEODAI-177925": {
     "id": "NEODAI-177925",
     "title": "DVD Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show\" MORNING MUSUME.'23 DVD Magazine Vol.145",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥5,000",
     "price_num": 5000,
@@ -69247,7 +69247,7 @@
   "NEODAI-177968": {
     "id": "NEODAI-177968",
     "title": "Collectible Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show\" Acrylic Stand [Fukumura Mizuki / Ikuta Erina]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥2,000",
     "price_num": 2000,
@@ -69260,7 +69260,7 @@
   "NEODAI-177969": {
     "id": "NEODAI-177969",
     "title": "Collectible Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show\" Solo 2L-Sized Photo Set of 2 B [Fukumura Mizuki]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -69273,7 +69273,7 @@
   "NEODAI-177970": {
     "id": "NEODAI-177970",
     "title": "Collectible Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show\" A4 Size Photo",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,600",
     "price_num": 1600,
@@ -69286,7 +69286,7 @@
   "NEODAI-177971": {
     "id": "NEODAI-177971",
     "title": "Collectible Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show\" Solo 2L-Sized Photo Set of 2 A [Ikuta Erina]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -69403,7 +69403,7 @@
   "NEODAI-138924": {
     "id": "NEODAI-138924",
     "title": "APPAREL Morning Musume. '23 Concert Tour Autumn \"Neverending Shine Show -Seiiki-\" Fukumura Mizuki Graduation Commemorative T-Shirt [Black] (Size L)",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,800",
     "price_num": 3800,
@@ -70127,7 +70127,7 @@
   "NEODAI-123809": {
     "id": "NEODAI-123809",
     "title": "Collectible Used [Secondhand] Oda Sakura (Morning Musume '18) Solo Microfiber Towel (Concert Tour 2018 -We are MORNING MUSUME-)",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,100",
     "price_num": 1100,
@@ -70166,7 +70166,7 @@
   "NEODAI-123816": {
     "id": "NEODAI-123816",
     "title": "Collectible Used [Secondhand] Nonaka Miki Solo Microfiber Towel (Morning Musume '17 Concert Tour Spring -THE INSPIRATION!-)",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,010",
     "price_num": 1010,
@@ -70192,7 +70192,7 @@
   "NEODAI-123866": {
     "id": "NEODAI-123866",
     "title": "Collectible Used [Secondhand] Iikubo Haruna Solo Microfiber Towel (Morning Musume '17 Concert Tour Spring -THE INSPIRATION!-)",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥900",
     "price_num": 900,
@@ -71004,7 +71004,7 @@
   "NEODAI-95053": {
     "id": "NEODAI-95053",
     "title": "APPAREL Morning Musume '20 Concert Tour Spring -MOMM- Solo T-Shirt [Kitagawa Rio] (Size XL)",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,000",
     "price_num": 3000,
@@ -71484,7 +71484,7 @@
   "NEODAI-82832": {
     "id": "NEODAI-82832",
     "title": "Collectible Used [Secondhand] Morning Musume. '20/Kaede Kaga/Whole body/Morning Musume. '20 life photograph \"\"Morning Musume. '19 Concert Tour Autumn ~KOKORO & KARADA~\" Part 6\"",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥400",
     "price_num": 400,
@@ -71498,7 +71498,7 @@
   "NEODAI-82835": {
     "id": "NEODAI-82835",
     "title": "Collectible Used [Secondhand] Collection Pinup Poster No. 20 Kaga Kaede (Morning Musume '19 Concert Tour Spring -BEST WISHES!-)",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥800",
     "price_num": 800,
@@ -71553,7 +71553,7 @@
   "NEODAI-81872": {
     "id": "NEODAI-81872",
     "title": "APPAREL Morning Musume '19 Concert Tour Spring -BEST WISHES!- Solo T-Shirt [Morito Chisaki / XL] NEODAI-81872",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,000",
     "price_num": 3000,
@@ -71702,7 +71702,7 @@
   "826148-A": {
     "id": "826148-A",
     "title": "Collectible [Morning Musume.'19 Concert Tour Aki - Kokoro & Karada -] Acrylic Stand [Kitagawa Rio & Okamura Homare & Yamazaki Mei] (15th Generation)",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,636",
     "price_num": 1636,
@@ -72125,7 +72125,7 @@
   "DCFGDS-818935-A": {
     "id": "DCFGDS-818935-A",
     "title": "Collectible [Morning Musume.'19 Concert Tour Haru - BEST WISHES! -] Solo Can Badge (3 Pieces) [Kaede Kaga]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,091",
     "price_num": 1091,
@@ -72139,7 +72139,7 @@
   "DCFGDS-818924-A": {
     "id": "DCFGDS-818924-A",
     "title": "Collectible [Morning Musume.'19 Concert Tour Haru - BEST WISHES! -] Solo Paper Fan [Kaede Kaga]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥909",
     "price_num": 909,
@@ -72407,7 +72407,7 @@
   "EPXE-5161": {
     "id": "EPXE-5161",
     "title": "Blu-ray Morning Musume.'19 Concert Tour Hatu - BEST WISHES! - FINAL",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥9,000",
     "price_num": 9000,
@@ -72421,7 +72421,7 @@
   "EPBE-5602": {
     "id": "EPBE-5602",
     "title": "DVD Morning Musume.'19 Concert Tour Hatu - BEST WISHES! - FINAL",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥7,000",
     "price_num": 7000,
@@ -73665,7 +73665,7 @@
   "EPXE-3014": {
     "id": "EPXE-3014",
     "title": "Blu-ray Morning Musume. Concert Tour 2006 Haru - Rainbow Seven -",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,000",
     "price_num": 3000,
@@ -74687,7 +74687,7 @@
   "EPBE-5412": {
     "id": "EPBE-5412",
     "title": "DVD Morning Musume. Concert Tour 2011 Haru Shin Soseiki Fantasy DX - 9 Kimen wo Mukaete -",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,800",
     "price_num": 3800,
@@ -75932,7 +75932,7 @@
   "EPBE-5200": {
     "id": "EPBE-5200",
     "title": "DVD Morning Musume Concert Tour 2006 Haru - Rainbow Seven",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,800",
     "price_num": 3800,
@@ -77809,7 +77809,7 @@
   "DCFGDS-809502-A": {
     "id": "DCFGDS-809502-A",
     "title": "Collectible L-sized Photo Set B (14 Pieces) [Morning Musume. 20th Anniversary Concert Tour 2018 Haru - We are MORNING MUSUME. -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,909",
     "price_num": 1909,
@@ -77906,7 +77906,7 @@
   "EPXE-5144": {
     "id": "EPXE-5144",
     "title": "Blu-ray Morning Musume. Tanjyo 20 Shunen Kinen Concert Tour 2018 Haru - We are MORNING MUSUME. - Final Ogata Haruna Sotsugyo Special",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥5,556",
     "price_num": 5556,
@@ -77920,7 +77920,7 @@
   "EPBE-5584": {
     "id": "EPBE-5584",
     "title": "DVD Morning Musume. Tanjyo 20 Shunen Kinen Concert Tour 2018 Haru - We are MORNING MUSUME. - Final Ogata Haruna Sotsugyo Special",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥4,630",
     "price_num": 4630,
@@ -78499,7 +78499,7 @@
   "DCFGDS-804368-A": {
     "id": "DCFGDS-804368-A",
     "title": "Collectible Muffler Towel [Morning Musume.'17] [Morning Musume. Tanjyo 20 Shunen Kinen Concert Tour 2017 Aki - We are MORNING MUSUME. -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥2,037",
     "price_num": 2037,
@@ -78513,7 +78513,7 @@
   "DCFGDS-804309-A": {
     "id": "DCFGDS-804309-A",
     "title": "Collectible Tour T-shirt (Size: L) [Morning Musume. Tanjyo 20 Shunen Kinen Concert Tour 2017 Aki - We are MORNING MUSUME. -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥2,727",
     "price_num": 2727,
@@ -78527,7 +78527,7 @@
   "DCFGDS-804884-A": {
     "id": "DCFGDS-804884-A",
     "title": "Collectible Morning Musume.'17 A Set of 14 Photos (L Size) [Live Viewing Ver.] [Morning Musume. Tanjyo 20 Shunen Kinen Concert Tour 2017 Aki - We are MORNING MUSUME. -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,944",
     "price_num": 1944,
@@ -78541,7 +78541,7 @@
   "DCFGDS-804437-A": {
     "id": "DCFGDS-804437-A",
     "title": "Collectible Private Shot A Set of 14 Photos (L Size) [e-LineUP!Mall Limited] [Morning Musume. Tanjyo 20 Shunen Kinen Concert Tour 2017 Aki - We are MORNING MUSUME. -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥1,944",
     "price_num": 1944,
@@ -78581,7 +78581,7 @@
   "EPXE-5129": {
     "id": "EPXE-5129",
     "title": "Blu-ray Morning Musume. Tanjyo 20 Shunen Kinen Concert Tour 2017 Aki - We are MORNING MUSUME. - Kudo Haruka Sotsugyo Special",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥12,000",
     "price_num": 12000,
@@ -78594,7 +78594,7 @@
   "EPBE-5566": {
     "id": "EPBE-5566",
     "title": "DVD Morning Musume. Tanjyo 20 Shunen Kinen Concert Tour 2017 Aki - We are MORNING MUSUME. - Kudo Haruka Sotsugyo Special",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥8,000",
     "price_num": 8000,
@@ -79421,7 +79421,7 @@
   "DCFGDS-900393": {
     "id": "DCFGDS-900393",
     "title": "Collectible Solo A5-sized Photo w/ Message [Erina Ikuta][Morning Musume.'16 Concert Tour Aki - MY VISION -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥463",
     "price_num": 463,
@@ -79434,7 +79434,7 @@
   "DCFGDS-900376": {
     "id": "DCFGDS-900376",
     "title": "Collectible Solo Microfiber Towel Part-3 [Sakura Oda][Morning Musume.'16 Concert Tour Aki - MY VISION -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,426",
     "price_num": 3426,
@@ -79448,7 +79448,7 @@
   "DCFGDS-900375": {
     "id": "DCFGDS-900375",
     "title": "Collectible Solo Microfiber Towel Part-3 [Haruka Kudo][Morning Musume.'16 Concert Tour Aki - MY VISION -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,426",
     "price_num": 3426,
@@ -79461,7 +79461,7 @@
   "DCFGDS-900371": {
     "id": "DCFGDS-900371",
     "title": "Collectible Solo Microfiber Towel Part-3 [Erina Ikuta][Morning Musume.'16 Concert Tour Aki - MY VISION -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,426",
     "price_num": 3426,
@@ -79474,7 +79474,7 @@
   "DCFGDS-900370": {
     "id": "DCFGDS-900370",
     "title": "Collectible Solo Microfiber Towel Part-3 [Mizuki Fukumura][Morning Musume.'16 Concert Tour Aki - MY VISION -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥3,426",
     "price_num": 3426,
@@ -80108,7 +80108,7 @@
   "DCFGDS-942325": {
     "id": "DCFGDS-942325",
     "title": "Collectible Akane Haga Solo Wrist Band [Morning Musume. '15 Concert Tour Aki - PRISM -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -80536,7 +80536,7 @@
   "DCFGDS-942809": {
     "id": "DCFGDS-942809",
     "title": "Collectible Riho Sayashi Graduation Memorial Silicone Wrist Band [Morning Musume. '15 Concert Tour Aki - PRISM -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥463",
     "price_num": 463,
@@ -80630,7 +80630,7 @@
   "DCFGDS-942318": {
     "id": "DCFGDS-942318",
     "title": "Collectible Ayumi Ishida Solo Wrist Band [Morning Musume. '15 Concert Tour Aki - PRISM -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -80736,7 +80736,7 @@
   "DCFGDS-942313": {
     "id": "DCFGDS-942313",
     "title": "Collectible Mizuki Fukumura Solo Wrist Band [Morning Musume. '15 Concert Tour Aki - PRISM -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -80749,7 +80749,7 @@
   "DCFGDS-942321": {
     "id": "DCFGDS-942321",
     "title": "Collectible Sakura Oda Solo Wrist Band [Morning Musume. '15 Concert Tour Aki - PRISM -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -80763,7 +80763,7 @@
   "DCFGDS-942323": {
     "id": "DCFGDS-942323",
     "title": "Collectible Miki Nonaka Solo Wrist Band [Morning Musume. '15 Concert Tour Aki - PRISM -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -80777,7 +80777,7 @@
   "DCFGDS-942324": {
     "id": "DCFGDS-942324",
     "title": "Collectible Maria Makino Solo Wrist Band [Morning Musume. '15 Concert Tour Aki - PRISM -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -80790,7 +80790,7 @@
   "DCFGDS-942322": {
     "id": "DCFGDS-942322",
     "title": "Collectible Haruna Ogata Solo Wrist Band [Morning Musume. '15 Concert Tour Aki - PRISM -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -80804,7 +80804,7 @@
   "DCFGDS-942320": {
     "id": "DCFGDS-942320",
     "title": "Collectible Haruka Kudo Solo Wrist Band [Morning Musume. '15 Concert Tour Aki - PRISM -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -80830,7 +80830,7 @@
   "DCFGDS-942314": {
     "id": "DCFGDS-942314",
     "title": "Collectible Erina Ikuta Solo Wrist Band [Morning Musume. '15 Concert Tour Aki - PRISM -]",
-    "artist": "W",
+    "artist": "Morning Musume",
     "category": "Hello! Project",
     "price": "¥741",
     "price_num": 741,
@@ -88755,7 +88755,7 @@
   "NEODAI-179526": {
     "id": "NEODAI-179526",
     "title": "Collectible [Shipping Estimate: Usually in 3-4 Weeks] [Limited Time Make-to-Order] Tsubaki Factory Concert Tour 2023 Autumn \"Atarayo\" 10/7 Dated Solo A5 Wide Size Photo [Akiyama Mao]",
-    "artist": "W",
+    "artist": "Tsubaki Factory",
     "category": "Hello! Project",
     "price": "¥600",
     "price_num": 600,
@@ -96964,7 +96964,7 @@
   "PCBP-51996": {
     "id": "PCBP-51996",
     "title": "DVD We are Buono! Buono! Live Tour 2010",
-    "artist": "W",
+    "artist": "Buono!",
     "category": "Hello! Project",
     "price": "¥4,762",
     "price_num": 4762,
@@ -96990,7 +96990,7 @@
   "NEOBK-719103": {
     "id": "NEOBK-719103",
     "title": "BOOK Buono! First Live Tour 2009 - Winter Festa! -",
-    "artist": "W",
+    "artist": "Buono!",
     "category": "Hello! Project",
     "price": "¥2,190",
     "price_num": 2190,
@@ -135475,7 +135475,7 @@
   "NEODAI-50490": {
     "id": "NEODAI-50490",
     "title": "Collectible NMB48 LIVE TOUR 2018 in Summer Random Raw Photo 5 set [A B]",
-    "artist": "W",
+    "artist": "NMB48",
     "category": "AKB48 Group",
     "price": "¥1,069",
     "price_num": 1069,
@@ -135501,7 +135501,7 @@
   "NEODAI-50539": {
     "id": "NEODAI-50539",
     "title": "Collectible NMB48 LIVE TOUR 2018 in Summer Random Raw Photo 5 set [C D]",
-    "artist": "W",
+    "artist": "NMB48",
     "category": "AKB48 Group",
     "price": "¥1,069",
     "price_num": 1069,
@@ -135566,7 +135566,7 @@
   "NEODAI-49668": {
     "id": "NEODAI-49668",
     "title": "Collectible NMB48 LIVE TOUR 2018 in Summer Face Towel (Hyogo)",
-    "artist": "W",
+    "artist": "NMB48",
     "category": "AKB48 Group",
     "price": "¥2,138",
     "price_num": 2138,
@@ -298578,7 +298578,7 @@
   "YRXS-80080": {
     "id": "YRXS-80080",
     "title": "Blu-ray 2026 ME:I 2ND ARENA LIVE TOUR \"ME:I WAY\" [Regular Edition]",
-    "artist": "ME:I",
+    "artist": "W",
     "category": "Modern Idols",
     "price": "¥4,500",
     "price_num": 4500,
@@ -298591,7 +298591,7 @@
   "YRXS-80078": {
     "id": "YRXS-80078",
     "title": "Blu-ray 2026 ME:I 2ND ARENA LIVE TOUR \"ME:I WAY\" [Limited Edition]",
-    "artist": "ME:I",
+    "artist": "W",
     "category": "Modern Idols",
     "price": "¥7,500",
     "price_num": 7500,
@@ -298604,7 +298604,7 @@
   "YRBS-80385": {
     "id": "YRBS-80385",
     "title": "DVD 2026 ME:I 2ND ARENA LIVE TOUR \"ME:I WAY\" [Regular Edition]",
-    "artist": "ME:I",
+    "artist": "W",
     "category": "Modern Idols",
     "price": "¥4,000",
     "price_num": 4000,
@@ -298617,7 +298617,7 @@
   "YRBS-80383": {
     "id": "YRBS-80383",
     "title": "DVD 2026 ME:I 2ND ARENA LIVE TOUR \"ME:I WAY\" [Limited Edition]",
-    "artist": "ME:I",
+    "artist": "W",
     "category": "Modern Idols",
     "price": "¥7,000",
     "price_num": 7000,
@@ -298933,7 +298933,7 @@
     "category": "Hello! Project",
     "price": "¥3,500",
     "price_num": 3500,
-    "release_date": "Available Now",
+    "release_date": "2026/12/01",
     "image": "https://st.cdjapan.co.jp/pictures/l/16/20/NEOBK-3272305.jpg?v=1",
     "availability": "preorder",
     "affiliate_url": "https://www.cdjapan.co.jp/aff/click.cgi/Psetup/3085/A033398/product%2FNEOBK-3272305",
@@ -298946,7 +298946,7 @@
     "category": "Hello! Project",
     "price": "¥3,400",
     "price_num": 3400,
-    "release_date": "Available Now",
+    "release_date": "2026/12/01",
     "image": "https://st.cdjapan.co.jp/pictures/l/16/29/NEOBK-3272290.jpg?v=1",
     "availability": "preorder",
     "affiliate_url": "https://www.cdjapan.co.jp/aff/click.cgi/Psetup/3085/A033398/product%2FNEOBK-3272290",

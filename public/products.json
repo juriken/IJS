@@ -4435,7 +4435,7 @@
   "HKT-D0024": {
     "id": "HKT-D0024",
     "title": "Blu-ray HKT48 Haru no Live Tour - Sashiko du Soleil 2016 - [Shipping Within Japan Only]",
-    "artist": "HKT48",
+    "artist": "W",
     "category": "AKB48 Group",
     "price": "¥21,000",
     "price_num": 21000,
@@ -31141,7 +31141,7 @@
   "NEOBK-57726": {
     "id": "NEOBK-57726",
     "title": "BOOK Berryz Kobo & Cute Nakayoshi Battle Concert Tour 2008 Haru Berryz Kamen VS Cutie Ranger (TOKYO NEWS MOOK Tsukan 110 Go)",
-    "artist": "Berryz Kobo",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥2,095",
     "price_num": 2095,
@@ -31167,7 +31167,7 @@
   "PKBP-5099": {
     "id": "PKBP-5099",
     "title": "DVD Berryz Kobo & Cute Nakayoshi Battle Concert Tour 2008 Haru - Berryz Kamen vs Cutie Ranger - with Berryz Kobo Tracks",
-    "artist": "Berryz Kobo",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥3,800",
     "price_num": 3800,
@@ -31180,7 +31180,7 @@
   "EPBE-5297": {
     "id": "EPBE-5297",
     "title": "DVD Berryz Kobo & Cute Nakayoshi Battle Concert Tour 2008 Haru - Berryz Kamen vs Cutie Ranger - with Cute Tracks",
-    "artist": "Berryz Kobo",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥3,800",
     "price_num": 3800,
@@ -31206,7 +31206,7 @@
   "PKBP-5091": {
     "id": "PKBP-5091",
     "title": "DVD Berryz Kobo Concert Tour 2007 Natsu -Welcome! Berryz Kyuden-",
-    "artist": "Berryz Kobo",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥3,800",
     "price_num": 3800,
@@ -36805,7 +36805,7 @@
   "EPBE-5194": {
     "id": "EPBE-5194",
     "title": "DVD Melon Kinenbi Concert Tour 2005 Winter \"Kyo mo Meron Ashita mo Meron, Christmas Ha Maskmeron De!\"",
-    "artist": "W",
+    "artist": "Melon Kinenbi",
     "category": "Hello! Project",
     "price": "¥3,800",
     "price_num": 3800,
@@ -90305,7 +90305,7 @@
   "PKBP-5041": {
     "id": "PKBP-5041",
     "title": "DVD Berryz Kobo Concert Tour 2005 Aki Switch ON!",
-    "artist": "Berryz Kobo",
+    "artist": "W",
     "category": "Hello! Project",
     "price": "¥3,800",
     "price_num": 3800,
@@ -139310,7 +139310,7 @@
   "HKT-D0023": {
     "id": "HKT-D0023",
     "title": "DVD HKT48 Haru no Live Tour - Sashiko du Soleil 2016 - [Shipping Within Japan Only]",
-    "artist": "HKT48",
+    "artist": "W",
     "category": "AKB48 Group",
     "price": "¥18,000",
     "price_num": 18000,
@@ -144579,7 +144579,7 @@
     "category": "AKB48 Group",
     "price": "¥4,620",
     "price_num": 4620,
-    "release_date": "2014/05/10",
+    "release_date": "2014/10/15",
     "image": "https://st.cdjapan.co.jp/pictures/l/08/17/COBA-6703.jpg?v=2",
     "availability": "oop",
     "affiliate_url": "https://www.cdjapan.co.jp/aff/click.cgi/Psetup/3085/A033398/product%2FCOBA-6703",

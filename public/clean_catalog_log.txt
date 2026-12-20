@@ -1,4 +1,4 @@
-IdolJapan.store Catalog Clean Log — 2026-12-19 20:04:23 UTC
+IdolJapan.store Catalog Clean Log — 2026-12-20 09:15:24 UTC
 ================================================================================
 Total Initial Releases:         22,835
 Purged False Positives:         0

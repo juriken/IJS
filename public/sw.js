@@ -3,7 +3,7 @@
  * Strategy: Cache-First for static assets, Stale-While-Revalidate for catalog payloads, Offline UI Fallback
  */
 
-const CACHE_NAME = 'idoljapan-cache-v20261229010832';
+const CACHE_NAME = 'idoljapan-cache-v20261229224805';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
